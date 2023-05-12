@@ -51,3 +51,4 @@ docker run --name pgadmin \
 ```
 
 
+![Screenshot_2023-05-12_09-48-04](https://github.com/rakotomandimby/insi-linux/assets/488088/187048c7-96df-42a6-9523-88f95a7f99d3)
